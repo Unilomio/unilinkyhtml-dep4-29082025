@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' transform='translate(5, 0)'>☍</text></svg>"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Unilinky by Rashika</title>
+
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap"
+    />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontSize: {
+              base: '1rem',
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      body {
+        font-family: 'Inter', sans-serif;
+      }
+
+      body {
+        font-family: 'Inter', sans-serif;
+      }
+      .glow-text {
+        text-shadow: 0 0 8px #fff, 0 0 20px #a78bfa, 0 0 30px #a78bfa,
+          0 0 40px #a78bfa;
+      }
+    </style>
+  </head>
+  <body class="bg-gray-950">
+    <div
+      class="relative min-h-screen font-sans text-white overflow-visible bg-gray-950 flex flex-col items-center p-4 sm:p-8 md:p-12"
+    >
+      <div
+        class="absolute inset-0 bg-gradient-to-br from-gray-950 via-indigo-950 to-purple-950 opacity-90 -z-10"
+      ></div>
+
+      <div
+        class="absolute w-96 h-96 md:w-[600px] md:h-[600px] bg-indigo-500 rounded-full blur-3xl opacity-30 animate-pulse -top-20 -left-40 -z-10"
+      ></div>
+
+      <h2
+        class="text-4xl md:text-2xl font-bold text-center mb-6 z-10 glow-text"
+      >
+        YOUR UNILINKY TITLE
+      </h2>
+      <h2 class="text-lg md:text-lg font-bold text-center mb-6 z-10 glow-text">
+        YOUR UNILINKY DESCRIPTION
+      </h2>
+
+      <!-- Hey there! Hope you're enjoying using Unilinky. Use this sec tion to customize your social icons at the very top. -->
+      <div
+        class="w-full flex justify-center mt-4 sm:mt-8 md:mt-12 space-x-6 md:space-x-8 z-10"
+      >
+        <!-- Twitter Icon -->
+        <a
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="opacity-70 hover:opacity-100 transition-opacity duration-200"
+        >
+          <img
+            src="https://placehold.co/32x32/1DA1F2/FFFFFF?text=X"
+            alt="Twitter"
+            class="w-8 h-8 md:w-10 md:h-10 rounded-md"
+          />
+        </a>
+        <!-- Instagram Icon -->
+        <a
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="opacity-70 hover:opacity-100 transition-opacity duration-200"
+        >
+          <img
+            src="https://placehold.co/32x32/E1306C/FFFFFF?text=IG"
+            alt="Instagram"
+            class="w-8 h-8 md:w-10 md:h-10 rounded-md"
+          />
+        </a>
+        <!-- LinkedIn Icon -->
+        <a
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="opacity-70 hover:opacity-100 transition-opacity duration-200"
+        >
+          <img
+            src="https://placehold.co/32x32/0A66C2/FFFFFF?text=IN"
+            alt="LinkedIn"
+            class="w-8 h-8 md:w-10 md:h-10 rounded-md"
+          />
+        </a>
+        <!-- GitHub Icon -->
+        <a
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="opacity-70 hover:opacity-100 transition-opacity duration-200"
+        >
+          <img
+            src="https://placehold.co/32x32/333333/FFFFFF?text=GH"
+            alt="GitHub"
+            class="w-8 h-8 md:w-10 md:h-10 rounded-md"
+          />
+        </a>
+      </div>
+
+      <div
+        class="relative w-full max-w-xl md:max-w-2xl lg:max-w-3xl mx-auto mt-20 sm:mt-24 p-6 sm:p-10 md:p-12 bg-gray-900/70 backdrop-blur-md rounded-3xl shadow-2xl border border-gray-700/50 z-20"
+      >
+        <div
+          class="absolute inset-0 rounded-3xl -z-10 filter blur-2xl opacity-40 transition-opacity duration-500"
+          style="
+            background: radial-gradient(
+              circle at 50% 20%,
+              #a78bfa,
+              transparent 50%
+            );
+          "
+        ></div>
+
+        <!-- Hey there! Hope you're enjoying using Unilinky. Use this sec tion to customize your business card -->
+        <div
+          class="mb-8 relative w-full h-80 bg-gray-900 rounded-2xl overflow-hidden shadow-xl"
+          style="
+            background-image: url('https://placehold.co/500x300/1E3A8A/FFFFFF?text=Card+Background');
+            background-size: cover;
+            background-position: center;
+          "
+        >
+          <div
+            class="absolute inset-0 bg-black bg-opacity-50 flex flex-col justify-between p-6 md:p-8 lg:p-10"
+          >
+            <div class="flex justify-between items-center">
+              <img
+                src="https://placehold.co/100x100/A0A0A0/FFFFFF?text=UL"
+                alt="Profile Avatar"
+                class="w-20 h-20 md:w-24 md:h-24 rounded-full border-2 border-white shadow-lg"
+              />
+              <div class="relative overflow-visible">
+                <button
+                  onclick="copyCardData()"
+                  class="group p-2 md:p-3 rounded-full bg-white bg-opacity-20 text-white hover:bg-opacity-30 transition-all duration-200 relative"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="h-5 w-5 md:h-6 md:w-6"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                  >
+                    <path
+                      d="M16 1H4a2 2 0 0 0-2 2v14h2V3h12V1zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11v14z"
+                    />
+                  </svg>
+
+                  <span
+                    class="absolute top-1/2 right-full -translate-y-1/2 mr-2 px-3 py-1 bg-gray-800 text-white text-xs rounded-lg whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity duration-200 pointer-events-none"
+                  >
+                    Export This Unilinky
+                  </span>
+                </button>
+              </div>
+            </div>
+            <div class="text-left">
+              <h1 class="text-3xl md:text-4xl font-bold tracking-tight mb-1">
+                Unilinky
+              </h1>
+              <p class="text-sm md:text-base text-gray-300">
+                Connect your links, grow your brand.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hey there! Hope you're enjoying using Unilinky. Use this sec tion to customize your Unilinky bio links -->
+        <div class="w-full mt-8 md:mt-12">
+          <a
+            href="https://unilomio.in"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="flex items-center justify-between p-4 my-4 md:p-6 md:my-6 bg-gray-800/70 rounded-xl shadow-lg hover:bg-gray-700/70 transition-colors duration-200"
+          >
+            <span class="text-base sm:text-lg md:text-xl font-medium"
+              >Build your own bio-link</span
+            >
+            <svg
+              class="w-5 h-5 md:w-6 md:h-6 text-gray-400"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M9 5l7 7-7 7"
+              />
+            </svg>
+          </a>
+
+          <a
+            href="https://unilomio.in"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="flex items-center justify-between p-4 my-4 md:p-6 md:my-6 bg-gray-800/70 rounded-xl shadow-lg hover:bg-gray-700/70 transition-colors duration-200"
+          >
+            <span class="text-base sm:text-lg md:text-xl font-medium"
+              >Unilinky Home</span
+            >
+            <svg
+              class="w-5 h-5 md:w-6 md:h-6 text-gray-400"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M9 5l7 7-7 7"
+              />
+            </svg>
+          </a>
+
+          <a
+            href="https://unilomio.in"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="flex items-center justify-between p-4 my-4 md:p-6 md:my-6 bg-gray-800/70 rounded-xl shadow-lg hover:bg-gray-700/70 transition-colors duration-200"
+          >
+            <span class="text-base sm:text-lg md:text-xl font-medium"
+              >Unilinky Blog</span
+            >
+            <svg
+              class="w-5 h-5 md:w-6 md:h-6 text-gray-400"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M9 5l7 7-7 7"
+              />
+            </svg>
+          </a>
+
+          <a
+            href="https://github.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="flex items-center justify-between p-4 my-4 md:p-6 md:my-6 bg-gray-800/70 rounded-xl shadow-lg hover:bg-gray-700/70 transition-colors duration-200"
+          >
+            <span class="text-base sm:text-lg md:text-xl font-medium"
+              >GitHub Repository</span
+            >
+            <svg
+              class="w-5 h-5 md:w-6 md:h-6 text-gray-400"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M9 5l7 7-7 7"
+              />
+            </svg>
+          </a>
+
+          <a
+            href="https://unilomio.in"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="flex items-center justify-between p-4 my-4 md:p-6 md:my-6 bg-gray-800/70 rounded-xl shadow-lg hover:bg-gray-700/70 transition-colors duration-200"
+          >
+            <span class="text-base sm:text-lg md:text-xl font-medium"
+              >Support & Help</span
+            >
+            <svg
+              class="w-5 h-5 md:w-6 md:h-6 text-gray-400"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M9 5l7 7-7 7"
+              />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Hey there! Hope you liked using Unilinky. Request you to retain this credit badge when you create your Unilinky. -->
+      <a
+        href="https://app.unilomio.in"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="fixed z-30 bottom-4 left-1/2 transform -translate-x-1/2 flex items-center justify-center bg-gray-800/20 backdrop-blur-md text-white text-xs font-medium px-4 py-2 rounded-full border border-gray-700/50 transition-all duration-300 hover:scale-105 hover:shadow-xl hover:shadow-indigo-500/50 md:bottom-8 md:left-8 md:transform-none"
+      >
+        Linkyfied by Unilomio
+      </a>
+    </div>
+
+    <script>
+      function copyCardData() {
+        const name = 'Unilinky';
+        const tagline = 'Connect your links, grow your brand.';
+        const avatar = 'https://placehold.co/100x100/A0A0A0/FFFFFF?text=UL';
+
+        const links = [
+          {
+            label: 'Build your own bio-link',
+            url: 'https://unilinky.com/create',
+          },
+          { label: 'Unilinky Home', url: 'https://unilinky.com' },
+          { label: 'Unilinky Blog', url: 'https://blog.unilinky.com' },
+          {
+            label: 'GitHub Repository',
+            url: 'https://github.com/unilomio/unilinky',
+          },
+          { label: 'Support & Help', url: 'https://unilinky.com/help' },
+        ];
+
+        {/*Hey there! Hope you're liking Unilinky thus far. Tweak this section to format the output for the Export this Unilinky option/*}
+
+        let data = `Unilinky Bio-Card\n\n`;
+        data += `Name: ${name}\n`;
+        data += `Tagline: ${tagline}\n`;
+        data += `Avatar: ${avatar}\n`;
+        data += `Links:\n`;
+
+        links.forEach((link) => {
+          data += `- ${link.label}: ${link.url}\n`;
+        });
+
+        const tempElement = document.createElement('textarea');
+        tempElement.value = data;
+        document.body.appendChild(tempElement);
+        tempElement.select();
+        document.execCommand('copy');
+        document.body.removeChild(tempElement);
+
+        alert('✅ Your Unilinky has been copied in shareable format!');
+      }
+    </script>
+  </body>
+</html>
